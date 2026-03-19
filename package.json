@@ -1,0 +1,9 @@
+{
+  "name": "@arslanmd/log",
+  "version": "1.0.2",
+  "description": "Beautiful colored logger by ArslanMD Official",
+  "main": "index.js",
+  "keywords": ["logger", "logs", "cli", "colors"],
+  "author": "Arslan-MD",
+  "license": "MIT"
+}
